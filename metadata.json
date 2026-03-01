@@ -1,0 +1,5 @@
+{
+  "name": "Menu Online",
+  "description": "Hệ thống gọi món trực tuyến qua mã QR, gửi đơn hàng trực tiếp qua Telegram.",
+  "requestFramePermissions": []
+}
